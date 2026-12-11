@@ -1,0 +1,14 @@
+{
+  "Apply": "تطبيق",
+  "Current context": "السياق الحالي",
+  "Delete the resources": "حذف الموارد",
+  "Describe the deployment": "وصف النشر (Deployment)",
+  "kubectl has no current context, so there is no cluster to talk to. Add your cluster's kubeconfig to ~/.kube/config (or start a local one: kind create cluster, minikube start), then: kubectl config use-context": "لا يملك kubectl سياقًا حاليًا، لذا لا يوجد عنقود للتواصل معه. أضف kubeconfig الخاص بعنقودك إلى ~/.kube/config (أو شغّل عنقودًا محليًا: kind create cluster، minikube start)، ثم: kubectl config use-context",
+  "Kubernetes": "Kubernetes",
+  "Logs (follow)": "السجلات (متابعة)",
+  "One nginx Deployment and its Service, to edit.": "Deployment واحد لـ nginx مع Service الخاص به، لتعديله.",
+  "Pods, services, ingress": "الـ Pods والخدمات والـ Ingress",
+  "Rollout restart": "إعادة تشغيل متدرّجة (Rollout restart)",
+  "Scaffold a k8s/ folder with a Deployment and a Service here": "إنشاء مجلد k8s/ فيه Deployment وService هنا",
+  "Shell in the deployment": "صدفة في الـ Deployment"
+}

@@ -71,3 +71,9 @@ The `workspacePlugin` block in `package.json` is the manifest the installer read
 | `ai/commands/kubernetes-status.md` | The command `/kubernetes-status` |
 | `ai/prompts/kubernetes-up-and-check.md` | The prompt `kubernetes-up-and-check` |
 | `tests/items.test.ts` | The shape of every item, and that it names nothing the plugin does not have |
+
+## Languages
+
+The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic the plugin's menus, pages and settings labels are in Arabic; an older dashboard shows the English text.
+
+After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-app npm run i18n` and add its translation to each catalog: `npm test` fails on a string that is not in the catalogs.
