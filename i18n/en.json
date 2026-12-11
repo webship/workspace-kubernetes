@@ -1,0 +1,14 @@
+[
+  "Apply",
+  "Current context",
+  "Delete the resources",
+  "Describe the deployment",
+  "kubectl has no current context, so there is no cluster to talk to. Add your cluster's kubeconfig to ~/.kube/config (or start a local one: kind create cluster, minikube start), then: kubectl config use-context",
+  "Kubernetes",
+  "Logs (follow)",
+  "One nginx Deployment and its Service, to edit.",
+  "Pods, services, ingress",
+  "Rollout restart",
+  "Scaffold a k8s/ folder with a Deployment and a Service here",
+  "Shell in the deployment"
+]
